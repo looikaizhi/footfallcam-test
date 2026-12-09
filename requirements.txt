@@ -1,0 +1,11 @@
+# Python >= 3.10; runs on CPU, uses a CUDA GPU when PyTorch sees one (install the CUDA build of torch first,
+# see pytorch.org); tested versions in brackets
+ultralytics>=8.3        # YOLO11 person + name-tag detectors, yolo11n-cls appearance features (8.4.226); installs torch
+torch>=2.2              # (2.15.0)
+opencv-python>=4.8      # (4.11) the non-headless build is needed for `visualize --show`
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3       # logistic-regression heads (learned appearance, comparison baselines)
+timm>=1.0               # DINOv2 ViT-S features for the name-tag comparison only (1.0.31)
+matplotlib>=3.7         # trajectory plot
+# system: ffmpeg (writes the H.264 visualisation video)

@@ -1,0 +1,11 @@
+# data/ is never committed. data.zip holds the inputs that cannot be rebuilt (labels, sample.mp4, task.pdf):
+#   unpack:  python -m zipfile -e data.zip data
+#   repack after changing a label:  python -m zipfile -c data.zip data/labels data/sample.mp4 data/task.pdf
+# Everything else under data/ is rebuilt by `prepare` / `prepare-public` (see README).
+data/
+
+# written by the pipeline
+outputs/
+
+__pycache__/
+*.pyc
